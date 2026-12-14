@@ -1,5 +1,5 @@
 {
-  "version": "0.30.9",
+  "version": "0.30.10",
   "description": "Desktop Kubernetes client with a built-in MCP server for AI agents",
   "homepage": "https://github.com/FriendsOfKubernetes/sextant",
   "license": "MIT|Apache-2.0",
@@ -9,8 +9,8 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/FriendsOfKubernetes/sextant/releases/download/v0.30.9/Sextant_0.30.9_x64_portable.zip",
-      "hash": "6dc50956608dd7142f1616fc3fe48b182aaa90350110c96a771f973d8bf0798d"
+      "url": "https://github.com/FriendsOfKubernetes/sextant/releases/download/v0.30.10/Sextant_0.30.10_x64_portable.zip",
+      "hash": "0c97afb8cff184b893f5136f79b6b5e29b1623f880c1ac023abea688ce547a52"
     }
   },
   "bin": "sextant.exe",
